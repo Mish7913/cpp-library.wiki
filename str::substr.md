@@ -3,7 +3,13 @@
 > _Returns a portion of the string from a multi byte string._
 
 ***
-Example:
+### :triangular_ruler: Parameters:
+* **str** - _string with which you will work._
+* **pos** - _position of the first character to be copied as a substring._
+* **len** - _number of characters to include in the substring (if the string is shorter, as many characters as possible are used)._
+
+***
+### :cherry_blossom: Example:
 ```cpp
 #include <iostream>
 #include "str.h"
