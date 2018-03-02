@@ -1,4 +1,4 @@
-:octocat: [cpp-library](https://github.com/Mish7913/cpp-library) / **str.h**
+:octocat: [cpp-library](https://github.com/Mish7913/cpp-library/wiki) / **str.h**
 
 Library for working with multi byte string.
 
