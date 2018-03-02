@@ -1,0 +1,17 @@
+[str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::wstr_to_str**
+### str::wstr_to_str
+str::wstr_to_str( std::wstring wstr ); _Convert multi byte wstring to string._
+
+***
+Example:
+```cpp
+#include <iostream>
+#include "str.h"
+
+int main (){
+	std::wstring text = L"Χαίρετε";
+	std::string str = str::wstr_to_str(text);
+	std::cout << str << std::endl;
+}
+```
+***
