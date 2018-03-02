@@ -2,7 +2,7 @@
 
 ## Member Functions:
 
-# str::str_to_wstr
+### str::str_to_wstr
 str::str_to_wstr( std::string str ); _Convert multi byte string to wstring._
 
 ***
@@ -19,7 +19,7 @@ int main (){
 ```
 ***
 ***
-# str::wstr_to_str
+### str::wstr_to_str
 str::wstr_to_str( std::wstring wstr ); _Convert multi byte wstring to string._
 
 ***
