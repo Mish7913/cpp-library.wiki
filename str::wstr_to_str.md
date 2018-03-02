@@ -4,7 +4,7 @@
 
 ***
 ### :triangular_ruler: Parameters:
-* **str** - _string to convert._
+* **wstr** - _wstring to convert._
 
 ***
 ### :cherry_blossom: Example:
