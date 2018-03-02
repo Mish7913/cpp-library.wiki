@@ -3,7 +3,12 @@
 > _Convert string to map using separator._
 
 ***
-Example:
+### :triangular_ruler: Parameters:
+* **str** - _string to convert._
+* **sep** - _string separator._
+
+***
+### :cherry_blossom: Example:
 ```cpp
 #include <iostream>
 #include "str.h"
