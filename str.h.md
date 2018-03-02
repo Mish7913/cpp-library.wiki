@@ -5,3 +5,4 @@
 * [str::str_to_wstr](https://github.com/Mish7913/cpp-library/wiki/str::str_to_wstr) - convert multi byte string to wstring.
 * [str::wstr_to_str](https://github.com/Mish7913/cpp-library/wiki/str::wstr_to_str) - convert multi byte wstring to string.
 * [str::substr](https://github.com/Mish7913/cpp-library/wiki/str::substr) - returns a portion of the string from a multi byte string.
+* [str::split_to_map](https://github.com/Mish7913/cpp-library/wiki/str::split_to_map) - convert multi byte wstring to string.
