@@ -1,6 +1,6 @@
 [str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::str_to_wstr**
-### str::str_to_wstr
-str::str_to_wstr( std::string str ); _Convert multi byte string to wstring._
+###### str::str_to_wstr( std::string str );
+> _Convert multi byte string to wstring._
 
 ***
 Example:
