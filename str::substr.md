@@ -1,4 +1,4 @@
-:octocat: [cpp-library](https://github.com/Mish7913/cpp-library) / [str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::substr**
+:octocat: [cpp-library](https://github.com/Mish7913/cpp-library/wiki) / [str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::substr**
 ###### str::substr( std::string str, int pos, int len );
 > _Returns a portion of the string from a multi byte string._
 
