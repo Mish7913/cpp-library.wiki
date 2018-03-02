@@ -29,8 +29,8 @@ Example:
 #include "str.h"
 
 int main (){
-	std::wstring text = "Χαίρετε";
-	std::string wstr = str::wstr_to_str(text);
+	std::wstring text = L"Χαίρετε";
+	std::string str = str::wstr_to_str(text);
 	std::cout << str << std::endl;
 }
 ```
