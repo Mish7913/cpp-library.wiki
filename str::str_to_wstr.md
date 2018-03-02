@@ -3,7 +3,11 @@
 > _Convert multi byte string to wstring._
 
 ***
-Example:
+### :triangular_ruler: Parameters:
+* **str** - _string to convert._
+
+***
+### :cherry_blossom: Example:
 ```cpp
 #include <iostream>
 #include "str.h"
