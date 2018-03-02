@@ -1,4 +1,6 @@
-**Library for working with multi byte string.**
+:octocat: [cpp-library](https://github.com/Mish7913/cpp-library) / **str.h**
+
+Library for working with multi byte string.
 
 ## Member Functions:
 
