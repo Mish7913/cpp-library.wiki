@@ -1,6 +1,6 @@
 :octocat: [cpp-library](https://github.com/Mish7913/cpp-library/wiki) / [str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::split_to_map**
 ###### str::split_to_map(std::string str, std::string sep);
-> _Convert string to map using separator.._
+> _Convert string to map using separator._
 
 ***
 Example:
