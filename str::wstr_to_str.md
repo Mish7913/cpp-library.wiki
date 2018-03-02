@@ -1,4 +1,4 @@
-:octocat: [str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::wstr_to_str**
+:octocat: [cpp-library](https://github.com/Mish7913/cpp-library) / [str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::wstr_to_str**
 ###### str::wstr_to_str( std::wstring wstr );
 > _Convert multi byte wstring to string._
 
