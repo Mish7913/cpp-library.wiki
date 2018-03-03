@@ -1,6 +1,6 @@
 :octocat: [cpp-library](https://github.com/Mish7913/cpp-library/wiki) / [str.h](https://github.com/Mish7913/cpp-library/wiki/str.h) / **str::replace**
 ###### str::replace( std::string str, int pos, int len, std::string rep );
-> _Replaces the portion of the string that begins at character pos and spans len characters._
+> _Replaces the portion of the multi byte string that begins at character pos and spans len characters._
 
 ***
 ### :triangular_ruler: Parameters:
