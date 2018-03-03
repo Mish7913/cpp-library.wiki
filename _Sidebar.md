@@ -6,3 +6,4 @@
   * [str::split_to_map](https://github.com/Mish7913/cpp-library/wiki/str::split_to_map)
   * [str::substr](https://github.com/Mish7913/cpp-library/wiki/str::substr)
   * [str::replace](https://github.com/Mish7913/cpp-library/wiki/str::replace)
+  * [str::length](https://github.com/Mish7913/cpp-library/wiki/str::length)
