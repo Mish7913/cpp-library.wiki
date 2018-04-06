@@ -7,3 +7,4 @@
   * [str::substr](https://github.com/Mish7913/cpp-library/wiki/str::substr)
   * [str::replace](https://github.com/Mish7913/cpp-library/wiki/str::replace)
   * [str::length](https://github.com/Mish7913/cpp-library/wiki/str::length)
+  * [str::find](https://github.com/Mish7913/cpp-library/wiki/str::find)
