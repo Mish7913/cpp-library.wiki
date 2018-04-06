@@ -8,3 +8,4 @@
 * [str::substr](https://github.com/Mish7913/cpp-library/wiki/str::substr) - returns a portion of the string from a multi byte string.
 * [str::replace](https://github.com/Mish7913/cpp-library/wiki/str::replace) - replaces the portion of the multi byte string that begins at character pos and spans len characters.
 * [str::length](https://github.com/Mish7913/cpp-library/wiki/str::length) - returns the length of the multi byte string.
+* [str::find](https://github.com/Mish7913/cpp-library/wiki/str::find) - returns a position of the first character from the search text of the multi byte string.
