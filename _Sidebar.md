@@ -9,3 +9,4 @@
   * [str::length](https://github.com/Mish7913/cpp-library/wiki/str::length)
   * [str::find](https://github.com/Mish7913/cpp-library/wiki/str::find)
   * [str::delete_html_tags](https://github.com/Mish7913/cpp-library/wiki/str::delete_html_tags)
+  * [str::find_replace](https://github.com/Mish7913/cpp-library/wiki/str::find_replace)
