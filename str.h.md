@@ -9,3 +9,4 @@
 * [str::replace](https://github.com/Mish7913/cpp-library/wiki/str::replace) - replaces the portion of the multi byte string that begins at character pos and spans len characters.
 * [str::length](https://github.com/Mish7913/cpp-library/wiki/str::length) - returns the length of the multi byte string.
 * [str::find](https://github.com/Mish7913/cpp-library/wiki/str::find) - returns a position of the first character from the search text of the multi byte string.
+* [str::delete_html_tags](https://github.com/Mish7913/cpp-library/wiki/str::delete_html_tags) - delete HTML Tags in the multi byte string.
